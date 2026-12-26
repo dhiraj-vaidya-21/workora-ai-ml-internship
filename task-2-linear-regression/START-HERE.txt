@@ -1,0 +1,92 @@
+WORKORA TASK KIT
+AI & Machine Learning - Task 2 of 7: Predicting Exam Scores with Linear Regression
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will train your first model: a linear regression that predicts a made-up
+student's final score from study hours, attendance and practice tests. You
+will keep 20% of the students aside as a test, measure the errors, plot
+predicted against actual scores, explain one big miss, and say what the
+model must not be used for.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-regression-guide.pdf
+    Train and test sets, filling empty cells, what the coefficients mean
+    (with a worked prediction), MAE and R squared, the expected numbers for
+    both ways of handling empty cells, and common problems.
+- 2-regression-starter.ipynb
+    A Python notebook that splits the data and fills the empty cells as a
+    worked example, and leaves the model, the errors, the plot and your
+    explanations for you, with a check against the answer key.
+- ml_student_scores_v1.csv
+    The data: 400 made-up students (study hours, attendance, sleep, practice
+    tests, previous and final score). A few cells are empty on purpose.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-regression-guide.pdf, especially "The ideas behind it".
+2.  Open 2-regression-starter.ipynb in Colab, upload
+    ml_student_scores_v1.csv, then Runtime, Run all.
+3.  Train LinearRegression on the training rows and predict the test rows.
+4.  Print MAE and R squared; the check cell should show OK.
+5.  Draw predicted against actual scores and explain the biggest miss from
+    its row.
+6.  Write one paragraph on what this model should not be used for, then
+    share the notebook.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your code, MAE and R
+  squared, the plot, the explanation of one large error and your paragraph
+  on what the model should not be used for.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The test rows were never used for training or for working out the
+    medians.
+[ ] Your MAE and R squared match the guide for the setup you chose.
+[ ] The paragraph names at least one decision the model must not be used
+    for.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- scikit-learn: train_test_split
+    https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html
+    Splitting rows into training and test sets, with random_state and
+    stratify.
+- scikit-learn: filling missing values
+    https://scikit-learn.org/stable/modules/impute.html
+    SimpleImputer and its strategies (mean, median, most frequent).
+- scikit-learn: LinearRegression
+    https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html
+    The model, its coef_ and intercept_, and a short example.
+- scikit-learn: metrics and scoring
+    https://scikit-learn.org/stable/modules/model_evaluation.html
+    What MAE, R squared, precision, recall and the confusion matrix measure.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
