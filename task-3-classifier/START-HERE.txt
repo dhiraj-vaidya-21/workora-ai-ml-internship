@@ -1,0 +1,86 @@
+WORKORA TASK KIT
+AI & Machine Learning - Task 3 of 7: Pass or Fail Classifier
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will turn the final score into a pass or fail label, train a logistic
+regression and a decision tree on the same students, and compare them by
+accuracy, precision, recall and their confusion matrices. Then you will
+decide which mistake matters more and recommend one model in plain words.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-classifier-guide.pdf
+    Why accuracy alone can fool you, the confusion matrix, precision and
+    recall worked with real numbers, which mistake matters more, the
+    expected results for both models, and common problems.
+- 2-classifier-starter.ipynb
+    A Python notebook that makes the label and the split and trains the
+    logistic regression as a worked example, and leaves the decision tree,
+    the comparison and your recommendation for you.
+- ml_student_scores_v1.csv
+    The data: 400 made-up students (study hours, attendance, sleep, practice
+    tests, previous and final score). A few cells are empty on purpose.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-classifier-guide.pdf, especially the confusion matrix and "Which
+    mistake matters more".
+2.  Open 2-classifier-starter.ipynb in Colab, upload
+    ml_student_scores_v1.csv, then Runtime, Run all.
+3.  Train the decision tree (max_depth=4) on the same split and add its
+    scores to the table.
+4.  Draw both confusion matrices and compare them with the "always pass"
+    baseline.
+5.  Write which mistake matters more and which model you recommend, with
+    numbers.
+6.  Run the check cell, then share the notebook.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with both models, the metrics
+  table, the confusion matrices and your recommendation.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Precision and recall are given for fail (pos_label=0), not only for
+    pass.
+[ ] The recommendation says how the model would be used, and fits that use.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- scikit-learn: LogisticRegression
+    https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html
+    The classifier, its options (max_iter, class_weight) and predict_proba.
+- scikit-learn: decision trees
+    https://scikit-learn.org/stable/modules/tree.html
+    How trees split the data, why depth matters, and plot_tree.
+- scikit-learn: metrics and scoring
+    https://scikit-learn.org/stable/modules/model_evaluation.html
+    What MAE, R squared, precision, recall and the confusion matrix measure.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
