@@ -1,0 +1,85 @@
+WORKORA TASK KIT
+AI & Machine Learning - Task 1 of 7: Exploring a Dataset in Google Colab
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will open a notebook in Google Colab, load a file of 400 made-up
+students, and find out what is in it: its shape, the column types, the empty
+cells and how the scores are spread. You will draw two charts and write
+three observations, including one about what the data cannot tell you.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-explore-guide.pdf
+    What a first look at a dataset should answer, each step with its code,
+    the numbers to expect, how to read a scatter plot and correlation, and
+    common problems.
+- 2-explore-starter.ipynb
+    A Python notebook (Colab or Jupyter) that loads the data and draws the
+    histogram, and leaves the missing-value count, the scatter plot and your
+    observations for you, with a check cell.
+- ml_student_scores_v1.csv
+    The data: 400 made-up students (study hours, attendance, sleep, practice
+    tests, previous and final score). A few cells are empty on purpose.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-explore-guide.pdf, especially the part on what a first look
+    should answer.
+2.  Open 2-explore-starter.ipynb in Colab, upload ml_student_scores_v1.csv,
+    then Runtime, Run all.
+3.  Count the empty cells in each column and look at describe().
+4.  Draw the scatter plot of study hours against final score and print the
+    correlation.
+5.  Write three observations, each with a number, one about what the data
+    cannot tell you.
+6.  Run the check cell, then share the notebook (Anyone with the link,
+    Viewer).
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook link (or GitHub repository link) with your outputs, two
+  charts and three observations.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] Every cell has run, so the outputs are saved with the notebook.
+[ ] Both charts have axis labels and a title.
+[ ] The observations use numbers from your own output.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- pandas user guide
+    https://pandas.pydata.org/docs/user_guide/index.html
+    Reading CSV files, missing values, describe() and grouping, with
+    examples.
+- Matplotlib: quick start
+    https://matplotlib.org/stable/users/explain/quick_start.html
+    Figures, axes, labels and titles: everything the charts in this task
+    need.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
