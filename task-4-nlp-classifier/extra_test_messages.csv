@@ -1,0 +1,41 @@
+message_id,category,message
+N001,billing,Why did my invoice go up this month? Nothing changed in my plan.
+N002,billing,I see two debits of the same amount on my credit card statement.
+N003,billing,The refund for my cancelled order has still not reached my bank.
+N004,billing,GST number is missing on the invoice you emailed me.
+N005,billing,The cashback promised on the offer page never showed up.
+N006,billing,UPI says success but your app says payment not received.
+N007,billing,Can I convert my last purchase into monthly instalments?
+N008,billing,I was charged for express shipping but I picked the free option.
+N009,billing,Please send a corrected bill with my company name on it.
+N010,billing,"money gone from wallet, order not placed!!"
+N011,delivery,Parcel shows delivered but there is nothing at my door.
+N012,delivery,My order has been stuck at the Nagpur hub for five days.
+N013,delivery,Can you deliver to my office address instead of home?
+N014,delivery,The box was wet and the shoes inside are ruined.
+N015,delivery,When will my order reach Pune? It was promised by Monday.
+N016,delivery,The delivery person left my package with a neighbour without asking.
+N017,delivery,Return pickup did not happen though I waited at home all day.
+N018,delivery,received someone elses order
+N019,delivery,tracking not updating since friday
+N020,delivery,The courier asked me for extra cash at the door.
+N021,technical,The app crashes as soon as I open my cart.
+N022,technical,Videos on product pages keep buffering.
+N023,technical,Your site shows a blank white screen in Firefox.
+N024,technical,The size filter does nothing on the shoes page.
+N025,technical,Every notification arrives twice.
+N026,technical,The pay button is greyed out and I cannot click it.
+N027,technical,I get error 500 when I upload a photo with my review.
+N028,technical,after the update the app shows a different language
+N029,technical,The barcode scanner in the app shows only a black screen.
+N030,technical,The OTP for checkout never arrives on my phone.
+N031,account,How do I delete my account and all my data?
+N032,account,I want to merge my two accounts into one.
+N033,account,My email address changed. How do I update it?
+N034,account,I am locked out after too many sign-in attempts.
+N035,account,Please stop the SMS offers I keep getting.
+N036,account,Someone changed my password and it was not me.
+N037,account,Can I add a family member as a second user on my profile?
+N038,account,I cannot see my old orders after signing in with Google.
+N039,account,change my registered mobile number pls
+N040,account,My profile picture and saved addresses have disappeared.

@@ -1,0 +1,481 @@
+message_id,category,message
+M0001,billing,The payment failed but the money was deducted from my bank account. This is the second time.
+M0002,technical,The checkout button does nothing when I tap it.
+M0003,billing,The EMI amount on my statement looks wrong.
+M0004,delivery,my order #69444 has not arrived yet. it was due last week. please reply soon.
+M0005,account,"Hi, How do I change the email on my account?"
+M0006,delivery,Can you deliver order #53494 to a different address? I am away this week. Thanks.
+M0007,technical,The checkout button does nothing when I tap it. This is the second time.
+M0008,technical,"Hi support, The app closes by itself when I open the cart. This is the second time."
+M0009,technical,Please help. The website is very slow on my phone.
+M0010,technical,"Hi, I cannot upload my photo, it shows an error. Thanks."
+M0011,delivery,"Hi, How long does delivery take to Jaipur? Please reply soon."
+M0012,technical,Search results do not load after the latest update. Thanks.
+M0013,account,please help. how do i stop marketing emails from my account settings?
+M0014,account,I am not getting the login code on my new number.
+M0015,billing,Please help. My coupon code WINTER15 was not applied at checkout. Thank you.
+M0016,delivery,My order #31059 has not arrived yet. It was due last week.
+M0017,account,"Hi, I am not getting the login code on my new number."
+M0018,technical,"Hi support, The app is stuck on the loading screen. Thanks."
+M0019,delivery,"hi support, only one of the two items in order #69196 was delivered. thanks."
+M0020,account,"Hello team, My account is locked after too many login attempts."
+M0021,technical,Urgent: Notifications stopped working after I updated the app. Thank you.
+M0022,technical,The website is very slow on my phone. Thanks.
+M0023,account,"someone else logged in to my account, please help."
+M0024,delivery,"Hi, Can I pick up order #69112 from the store instead? This is the second time."
+M0025,account,"Hi support, Can I merge my two accounts into one? Thank you."
+M0026,account,Please help. My account is locked after too many login attempts. This is the second time.
+M0027,technical,"Hello team, The checkout button does nothing when I tap it. This is the second time."
+M0028,billing,"Hello team, Please explain the extra charge of Rs 2499 on my bill."
+M0029,billing,"Hi, My coupon code WINTER15 was not applied at checkout."
+M0030,billing,"Hello team, The payment failed but the money was deducted from my bank account. Please reply soon."
+M0031,billing,"Hi, My coupon code NEW50 was not applied at checkout."
+M0032,billing,i asked for a refund for order #75000 4 days ago and still have not got it. thanks.
+M0033,delivery,Please help. How long does delivery take to Nagpur?
+M0034,delivery,the courier called but never came to my building.
+M0035,account,"Hi support, I forgot my password and the reset link has expired."
+M0036,billing,Urgent: The EMI amount on my statement looks wrong.
+M0037,account,"Hi support, How do I change the email on my account?"
+M0038,billing,"Hi, The EMI amount on my statement looks wrong."
+M0039,account,I forgot my password and the reset link has expired. Please reply soon.
+M0040,technical,Urgent: The app closes by itself when I open the cart. Thanks.
+M0041,technical,Notifications stopped working after I updated the app. Thank you.
+M0042,technical,The page shows error E-104 when I try to pay. This is the second time.
+M0043,technical,Dark mode makes the text impossible to read. Thank you.
+M0044,account,urgent: my account is locked after too many login attempts. please reply soon.
+M0045,account,"please help. someone else logged in to my account, please help. thank you."
+M0046,delivery,Please help. My order #18064 has not arrived yet. It was due last week. Thank you.
+M0047,billing,I cancelled order #13188 but was still charged.
+M0048,technical,"Hi support, I cannot upload my photo, it shows an error. Please reply soon."
+M0049,billing,I cancelled order #39157 but was still charged.
+M0050,technical,Dark mode makes the text impossible to read. Thanks.
+M0051,delivery,"Hi support, How long does delivery take to Pune? Thank you."
+M0052,delivery,How long does delivery take to Mysuru?
+M0053,delivery,Please help. Only one of the two items in order #65855 was delivered. Thanks.
+M0054,billing,"Hi, Why is my bill Rs 799 this month? It is usually lower. Thank you."
+M0055,technical,"Hello team, Dark mode makes the text impossible to read. This is the second time."
+M0056,delivery,Urgent: The courier called but never came to my building.
+M0057,account,How do I change the email on my account? Thank you.
+M0058,account,how do i change the email on my account?
+M0059,delivery,The tracking page has not updated for 7 days.
+M0060,delivery,The tracking page has not updated for 11 days.
+M0061,delivery,The delivery agent marked it delivered but I did not get anything.
+M0062,technical,"hi support, images on the product page are not loading."
+M0063,account,Please help. Please delete my account and my data.
+M0064,delivery,Please help. The tracking page has not updated for 8 days. Please reply soon.
+M0065,account,"Hi support, How do I update the name on my profile? This is the second time."
+M0066,delivery,Urgent: Can you deliver order #65645 to a different address? I am away this week.
+M0067,account,"Hello team, How do I update the name on my profile?"
+M0068,account,"Hi, How do I stop marketing emails from my account settings? Thank you."
+M0069,technical,Please help. The app is stuck on the loading screen. Thanks.
+M0070,delivery,"Hi, Only one of the two items in order #89686 was delivered. Please reply soon."
+M0071,technical,"Hi support, The app is stuck on the loading screen. This is the second time."
+M0072,technical,The app closes by itself when I open the cart.
+M0073,delivery,my order #84364 has not arrived yet. it was due two days ago. this is the second time.
+M0074,technical,"Hi support, The checkout button does nothing when I tap it. Thanks."
+M0075,technical,Please help. Notifications stopped working after I updated the app.
+M0076,delivery,"Hello team, The tracking page has not updated for 11 days."
+M0077,account,"Hi, I am not getting the login code on my new number. Thanks."
+M0078,technical,Urgent: The page shows error 502 when I try to pay. Thanks.
+M0079,delivery,"Hello team, The package arrived damaged and the box was torn. This is the second time."
+M0080,billing,"Hi support, My coupon code FEST20 was not applied at checkout."
+M0081,billing,Urgent: The EMI amount on my statement looks wrong. Thanks.
+M0082,billing,Can I get a GST invoice for my last purchase?
+M0083,account,How do I stop marketing emails from my account settings? Thanks.
+M0084,delivery,"Hello team, Can I pick up order #31461 from the store instead? Thank you."
+M0085,billing,Urgent: I cancelled order #73812 but was still charged. This is the second time.
+M0086,technical,The app closes by itself when I open the cart. Thanks.
+M0087,account,I want to change the phone number on my profile. This is the second time.
+M0088,delivery,"Hello team, Can you deliver order #45119 to a different address? I am away this week. This is the second time."
+M0089,account,"Someone else logged in to my account, please help. Thanks."
+M0090,technical,"Hello team, Images on the product page are not loading. Thanks."
+M0091,delivery,"hi, how long does delivery take to pune? thank you."
+M0092,technical,the website is very slow on my phone.
+M0093,account,How do I update the name on my profile? Thank you.
+M0094,billing,I cancelled order #19070 but was still charged. Thank you.
+M0095,account,Please help. I am not getting the login code on my new number. Thanks.
+M0096,technical,"hi, the checkout button does nothing when i tap it. thanks."
+M0097,account,"Hi support, I am not getting the login code on my new number. Thanks."
+M0098,billing,the payment failed but the money was deducted from my bank account.
+M0099,technical,"Hi support, I cannot upload my photo, it shows an error."
+M0100,technical,"Hello team, The app is stuck on the loading screen."
+M0101,billing,"hello team, my coupon code save10 was not applied at checkout. this is the second time."
+M0102,billing,"Hi support, I was charged twice for order #59393. Please refund the extra Rs 2499. Thanks."
+M0103,delivery,i received the wrong item in my parcel. thanks.
+M0104,account,"Hi, How do I change the email on my account? This is the second time."
+M0105,billing,"Hi, Why is my bill Rs 2499 this month? It is usually lower."
+M0106,account,"hello team, i am not getting the login code on my new number. thanks."
+M0107,account,"Someone else logged in to my account, please help."
+M0108,account,Please delete my account and my data. This is the second time.
+M0109,account,How do I stop marketing emails from my account settings? Thank you.
+M0110,technical,The website is very slow on my phone. Thank you.
+M0111,account,"hi support, how do i stop marketing emails from my account settings? thank you."
+M0112,technical,"Hello team, Search results do not load after the latest update. Please reply soon."
+M0113,billing,"hello team, i was charged twice for order #31495. please refund the extra rs 450. thanks."
+M0114,delivery,"hello team, can i pick up order #58232 from the store instead?"
+M0115,technical,"Hi support, The checkout button does nothing when I tap it. Please reply soon."
+M0116,billing,Urgent: I cancelled order #68765 but was still charged.
+M0117,billing,Why is my bill Rs 450 this month? It is usually lower.
+M0118,account,"Hi, I forgot my password and the reset link has expired. Please reply soon."
+M0119,account,"Please help. Someone else logged in to my account, please help. Thank you."
+M0120,billing,the payment failed but the money was deducted from my bank account. thanks.
+M0121,technical,The page shows error 502 when I try to pay. This is the second time.
+M0122,delivery,"Hi support, Only one of the two items in order #53444 was delivered. This is the second time."
+M0123,account,"Hello team, Please delete my account and my data. Please reply soon."
+M0124,delivery,"Hi support, I received the wrong item in my parcel. Please reply soon."
+M0125,technical,"Hi, Notifications stopped working after I updated the app. This is the second time."
+M0126,billing,Please explain the extra charge of Rs 299 on my bill. This is the second time.
+M0127,technical,"Hi support, The app closes by itself when I open the cart."
+M0128,technical,Urgent: Notifications stopped working after I updated the app. This is the second time.
+M0129,technical,the checkout button does nothing when i tap it. thank you.
+M0130,account,How do I change the email on my account?
+M0131,technical,"Hello team, Notifications stopped working after I updated the app."
+M0132,technical,Images on the product page are not loading.
+M0133,billing,Urgent: Why is my bill Rs 1199 this month? It is usually lower. Please reply soon.
+M0134,technical,"Hello team, The page shows error E-104 when I try to pay. This is the second time."
+M0135,delivery,Can you deliver order #78374 to a different address? I am away this week. Please reply soon.
+M0136,delivery,"hi, the tracking page has not updated for 11 days. thanks."
+M0137,billing,"Hi, I was charged twice for order #13266. Please refund the extra Rs 799."
+M0138,account,"urgent: someone else logged in to my account, please help."
+M0139,billing,Please explain the extra charge of Rs 2499 on my bill. Please reply soon.
+M0140,delivery,"Hello team, Can I pick up order #72071 from the store instead? This is the second time."
+M0141,billing,Can I get a GST invoice for my last purchase? Thank you.
+M0142,billing,Urgent: I paid by UPI but the order still says payment pending. Thank you.
+M0143,delivery,How long does delivery take to Guwahati?
+M0144,technical,"Hi support, The website is very slow on my phone. Please reply soon."
+M0145,delivery,"Hi, The courier called but never came to my building. This is the second time."
+M0146,billing,I cancelled order #12007 but was still charged. Please reply soon.
+M0147,account,"Please help. Someone else logged in to my account, please help. This is the second time."
+M0148,account,"Hi, Can I merge my two accounts into one?"
+M0149,technical,dark mode makes the text impossible to read. please reply soon.
+M0150,technical,Please help. The app is stuck on the loading screen. This is the second time.
+M0151,billing,i was charged twice for order #48285. please refund the extra rs 2499.
+M0152,billing,Why is my bill Rs 1199 this month? It is usually lower. Thank you.
+M0153,technical,Notifications stopped working after I updated the app. Please reply soon.
+M0154,delivery,urgent: i received the wrong item in my parcel. please reply soon.
+M0155,billing,"Hello team, Please explain the extra charge of Rs 149 on my bill."
+M0156,billing,Urgent: Please explain the extra charge of Rs 149 on my bill.
+M0157,account,Please delete my account and my data. Please reply soon.
+M0158,billing,The EMI amount on my statement looks wrong. Thank you.
+M0159,technical,the app closes by itself when i open the cart. please reply soon.
+M0160,delivery,My order #12874 has not arrived yet. It was due yesterday. This is the second time.
+M0161,delivery,"hi, the tracking page has not updated for 3 days."
+M0162,delivery,"hello team, the package arrived damaged and the box was torn. this is the second time."
+M0163,billing,My coupon code FEST20 was not applied at checkout. Thanks.
+M0164,technical,"Hi support, Dark mode makes the text impossible to read. Thank you."
+M0165,billing,Please help. I cancelled order #25636 but was still charged. This is the second time.
+M0166,technical,"Hi, Notifications stopped working after I updated the app."
+M0167,technical,"Hello team, The page shows error 502 when I try to pay. Thank you."
+M0168,delivery,"hi support, the delivery agent marked it delivered but i did not get anything."
+M0169,billing,"Hi, My coupon code FEST20 was not applied at checkout. Thank you."
+M0170,account,can i merge my two accounts into one?
+M0171,account,"Hi, How do I stop marketing emails from my account settings?"
+M0172,technical,The app is stuck on the loading screen. Please reply soon.
+M0173,delivery,Only one of the two items in order #43545 was delivered.
+M0174,billing,why is my bill rs 450 this month? it is usually lower.
+M0175,billing,Urgent: The payment failed but the money was deducted from my bank account.
+M0176,delivery,the courier called but never came to my building. thank you.
+M0177,technical,"Hi, The checkout button does nothing when I tap it."
+M0178,account,"Someone else logged in to my account, please help. Thank you."
+M0179,account,"Hello team, I am not getting the login code on my new number. Please reply soon."
+M0180,billing,"Hello team, I cancelled order #89636 but was still charged."
+M0181,account,Can I merge my two accounts into one?
+M0182,delivery,How long does delivery take to Guwahati? Please reply soon.
+M0183,account,Can I merge my two accounts into one? Thank you.
+M0184,billing,Urgent: Can I get a GST invoice for my last purchase? Please reply soon.
+M0185,account,Urgent: I want to change the phone number on my profile.
+M0186,delivery,can i pick up order #11297 from the store instead? thanks.
+M0187,technical,Images on the product page are not loading. Please reply soon.
+M0188,delivery,"hello team, can i pick up order #95144 from the store instead?"
+M0189,technical,urgent: the page shows error e-104 when i try to pay. this is the second time.
+M0190,delivery,Please help. The courier called but never came to my building. Thank you.
+M0191,technical,"hi, images on the product page are not loading. thank you."
+M0192,account,"Hi, I am not getting the login code on my new number. Thank you."
+M0193,technical,"Hello team, The page shows error timeout when I try to pay. Thank you."
+M0194,delivery,How long does delivery take to Indore? Please reply soon.
+M0195,account,"Please help. Someone else logged in to my account, please help."
+M0196,delivery,Urgent: I received the wrong item in my parcel. Thanks.
+M0197,account,"Hi support, How do I update the name on my profile?"
+M0198,billing,"Hi, I paid by UPI but the order still says payment pending."
+M0199,technical,"Hi, Search results do not load after the latest update. Thanks."
+M0200,technical,The page shows error timeout when I try to pay. Thanks.
+M0201,account,I want to change the phone number on my profile.
+M0202,technical,"hi, the page shows error timeout when i try to pay. thanks."
+M0203,account,"hi, can i merge my two accounts into one? this is the second time."
+M0204,account,"Hello team, How do I stop marketing emails from my account settings?"
+M0205,account,"Hello team, I am not getting the login code on my new number."
+M0206,billing,Urgent: My coupon code NEW50 was not applied at checkout.
+M0207,account,Urgent: I forgot my password and the reset link has expired. Thank you.
+M0208,technical,"Hello team, Search results do not load after the latest update. This is the second time."
+M0209,delivery,"Hi, Can I pick up order #74235 from the store instead? Please reply soon."
+M0210,account,"Hello team, Someone else logged in to my account, please help. Thank you."
+M0211,billing,Urgent: I paid by UPI but the order still says payment pending.
+M0212,billing,Please help. The payment failed but the money was deducted from my bank account.
+M0213,technical,"Hi, Images on the product page are not loading."
+M0214,technical,"Hi, Search results do not load after the latest update."
+M0215,billing,The payment failed but the money was deducted from my bank account.
+M0216,technical,"hi support, the app is stuck on the loading screen. this is the second time."
+M0217,delivery,Please help. How long does delivery take to Nagpur? Thanks.
+M0218,billing,"Hi support, I asked for a refund for order #17801 12 days ago and still have not got it. Please reply soon."
+M0219,delivery,The tracking page has not updated for 6 days. Thanks.
+M0220,account,"hello team, how do i update the name on my profile?"
+M0221,delivery,"Hello team, The package arrived damaged and the box was torn."
+M0222,account,please delete my account and my data. thank you.
+M0223,technical,The app is stuck on the loading screen. Thanks.
+M0224,delivery,urgent: the courier called but never came to my building. thanks.
+M0225,account,"Hi support, My account is locked after too many login attempts."
+M0226,delivery,"hi support, can i pick up order #42741 from the store instead? please reply soon."
+M0227,technical,search results do not load after the latest update.
+M0228,account,"Someone else logged in to my account, please help. Please reply soon."
+M0229,delivery,"Hello team, Can you deliver order #80071 to a different address? I am away this week. Please reply soon."
+M0230,technical,"Hi, The website is very slow on my phone."
+M0231,delivery,"Hi support, Only one of the two items in order #85915 was delivered. Thanks."
+M0232,billing,Please help. My coupon code WINTER15 was not applied at checkout. Please reply soon.
+M0233,account,"hi, how do i change the email on my account?"
+M0234,account,"Hi support, How do I change the email on my account? Thanks."
+M0235,technical,"Hello team, The website is very slow on my phone. Thanks."
+M0236,billing,The payment failed but the money was deducted from my bank account. Thank you.
+M0237,technical,"Hi, Dark mode makes the text impossible to read."
+M0238,account,"Hi, How do I update the name on my profile? Thank you."
+M0239,billing,I asked for a refund for order #32934 10 days ago and still have not got it. Thank you.
+M0240,account,Urgent: How do I stop marketing emails from my account settings?
+M0241,delivery,"Hi support, How long does delivery take to Jaipur? This is the second time."
+M0242,technical,"Hi support, Search results do not load after the latest update."
+M0243,delivery,"Hi, The courier called but never came to my building. Thank you."
+M0244,account,please help. i am not getting the login code on my new number. thank you.
+M0245,technical,Images on the product page are not loading. Thanks.
+M0246,delivery,Urgent: Can I pick up order #18299 from the store instead? Please reply soon.
+M0247,billing,"hi support, i paid by upi but the order still says payment pending. thank you."
+M0248,account,"Hi support, I am not getting the login code on my new number. Thank you."
+M0249,delivery,Only one of the two items in order #41472 was delivered. Please reply soon.
+M0250,billing,The payment failed but the money was deducted from my bank account. Please reply soon.
+M0251,billing,My coupon code SAVE10 was not applied at checkout.
+M0252,delivery,The package arrived damaged and the box was torn. Please reply soon.
+M0253,billing,"Hello team, The payment failed but the money was deducted from my bank account."
+M0254,delivery,Urgent: Can I pick up order #89825 from the store instead?
+M0255,technical,"Hi support, The checkout button does nothing when I tap it. This is the second time."
+M0256,technical,Search results do not load after the latest update.
+M0257,account,"hello team, how do i change the email on my account? thank you."
+M0258,billing,"Hi support, Can I get a GST invoice for my last purchase?"
+M0259,billing,"Hi, Please explain the extra charge of Rs 799 on my bill."
+M0260,delivery,Please help. How long does delivery take to Indore?
+M0261,account,Urgent: How do I change the email on my account? This is the second time.
+M0262,delivery,I received the wrong item in my parcel.
+M0263,account,Please help. How do I update the name on my profile? Thanks.
+M0264,delivery,The package arrived damaged and the box was torn. Thanks.
+M0265,technical,Notifications stopped working after I updated the app. This is the second time.
+M0266,account,"Hi support, I want to change the phone number on my profile."
+M0267,account,"Hi support, How do I change the email on my account? Thank you."
+M0268,billing,please explain the extra charge of rs 299 on my bill.
+M0269,account,"hi support, my account is locked after too many login attempts. thanks."
+M0270,account,"Hi support, How do I stop marketing emails from my account settings?"
+M0271,delivery,urgent: the tracking page has not updated for 4 days. thanks.
+M0272,technical,Please help. The page shows error 502 when I try to pay. Thank you.
+M0273,billing,I cancelled order #72898 but was still charged. This is the second time.
+M0274,billing,"Hi support, The payment failed but the money was deducted from my bank account."
+M0275,delivery,Only one of the two items in order #52528 was delivered. This is the second time.
+M0276,delivery,"Hi support, I received the wrong item in my parcel. Thank you."
+M0277,delivery,The tracking page has not updated for 10 days.
+M0278,delivery,i received the wrong item in my parcel.
+M0279,delivery,Please help. Only one of the two items in order #20607 was delivered.
+M0280,technical,"Hello team, Dark mode makes the text impossible to read. Thank you."
+M0281,account,"Hello team, Please delete my account and my data."
+M0282,account,"Hi support, I am not getting the login code on my new number."
+M0283,delivery,"hi, how long does delivery take to indore? thanks."
+M0284,billing,please help. can i get a gst invoice for my last purchase?
+M0285,billing,"Hi support, I cancelled order #91347 but was still charged."
+M0286,delivery,Urgent: How long does delivery take to Lucknow? Please reply soon.
+M0287,technical,Urgent: Dark mode makes the text impossible to read. Thank you.
+M0288,account,My account is locked after too many login attempts.
+M0289,technical,"hi, images on the product page are not loading. this is the second time."
+M0290,technical,Urgent: The page shows error E-104 when I try to pay. This is the second time.
+M0291,billing,Please help. The payment failed but the money was deducted from my bank account. Thank you.
+M0292,technical,"Hello team, The website is very slow on my phone. This is the second time."
+M0293,delivery,urgent: the delivery agent marked it delivered but i did not get anything. thanks.
+M0294,delivery,How long does delivery take to Indore? Thank you.
+M0295,delivery,"Hello team, The courier called but never came to my building. Thanks."
+M0296,technical,"Urgent: I cannot upload my photo, it shows an error."
+M0297,technical,the page shows error e-104 when i try to pay.
+M0298,delivery,"Hi, I received the wrong item in my parcel. Thank you."
+M0299,billing,"Hello team, I cancelled order #88759 but was still charged. Thank you."
+M0300,billing,My coupon code SAVE10 was not applied at checkout. Thanks.
+M0301,delivery,How long does delivery take to Indore? This is the second time.
+M0302,billing,i paid by upi but the order still says payment pending.
+M0303,delivery,"Hello team, Only one of the two items in order #93842 was delivered."
+M0304,account,"Hi, Please delete my account and my data. Thanks."
+M0305,account,"Hi, Someone else logged in to my account, please help."
+M0306,billing,"Hi support, Why is my bill Rs 299 this month? It is usually lower. Thanks."
+M0307,technical,Notifications stopped working after I updated the app.
+M0308,billing,please explain the extra charge of rs 2499 on my bill. thank you.
+M0309,technical,"hello team, search results do not load after the latest update. thank you."
+M0310,technical,Please help. Dark mode makes the text impossible to read. Thanks.
+M0311,billing,"Hi support, I was charged twice for order #68167. Please refund the extra Rs 299. Please reply soon."
+M0312,billing,"Hello team, Can I get a GST invoice for my last purchase?"
+M0313,technical,"Hello team, Notifications stopped working after I updated the app. Thanks."
+M0314,billing,"Hi support, Can I get a GST invoice for my last purchase? Thank you."
+M0315,billing,"Hi, I asked for a refund for order #50959 8 days ago and still have not got it. Thank you."
+M0316,delivery,Urgent: The courier called but never came to my building. Thanks.
+M0317,technical,"Hello team, The page shows error E-104 when I try to pay."
+M0318,account,urgent: how do i update the name on my profile?
+M0319,delivery,Please help. How long does delivery take to Mysuru?
+M0320,delivery,urgent: the delivery agent marked it delivered but i did not get anything. this is the second time.
+M0321,billing,Urgent: The payment failed but the money was deducted from my bank account. Please reply soon.
+M0322,account,My account is locked after too many login attempts. Thanks.
+M0323,account,Please help. How do I change the email on my account? Thanks.
+M0324,account,Please help. I forgot my password and the reset link has expired.
+M0325,billing,"Hi, I cancelled order #78435 but was still charged."
+M0326,delivery,Only one of the two items in order #54740 was delivered. This is the second time.
+M0327,billing,"Hello team, I was charged twice for order #43264. Please refund the extra Rs 1199."
+M0328,delivery,"hi support, the tracking page has not updated for 9 days. this is the second time."
+M0329,billing,"Hello team, I paid by UPI but the order still says payment pending. Please reply soon."
+M0330,billing,Urgent: I was charged twice for order #85934. Please refund the extra Rs 799.
+M0331,billing,"Hi support, Please explain the extra charge of Rs 149 on my bill. Thank you."
+M0332,technical,"Hello team, The website is very slow on my phone."
+M0333,technical,"Hi support, Search results do not load after the latest update. Thanks."
+M0334,delivery,urgent: the courier called but never came to my building.
+M0335,delivery,Only one of the two items in order #96646 was delivered. Thank you.
+M0336,account,please help. i am not getting the login code on my new number. thanks.
+M0337,account,Urgent: I am not getting the login code on my new number. Thank you.
+M0338,delivery,"Hello team, Can I pick up order #10830 from the store instead?"
+M0339,account,"Urgent: Someone else logged in to my account, please help."
+M0340,billing,Why is my bill Rs 450 this month? It is usually lower. Please reply soon.
+M0341,billing,The EMI amount on my statement looks wrong. This is the second time.
+M0342,account,"Hi support, I forgot my password and the reset link has expired. Please reply soon."
+M0343,technical,"Hi support, Notifications stopped working after I updated the app."
+M0344,billing,"Hi support, I was charged twice for order #11672. Please refund the extra Rs 149."
+M0345,delivery,"Hi support, I received the wrong item in my parcel."
+M0346,account,"Hi support, I forgot my password and the reset link has expired. Thanks."
+M0347,technical,Urgent: The app closes by itself when I open the cart.
+M0348,billing,Urgent: Why is my bill Rs 149 this month? It is usually lower. Thank you.
+M0349,technical,"Hi support, The website is very slow on my phone. Thanks."
+M0350,technical,The checkout button does nothing when I tap it. Thanks.
+M0351,billing,"Hello team, Can I get a GST invoice for my last purchase? Please reply soon."
+M0352,billing,"Hello team, I paid by UPI but the order still says payment pending."
+M0353,delivery,Urgent: The tracking page has not updated for 11 days.
+M0354,account,"Hello team, I forgot my password and the reset link has expired. This is the second time."
+M0355,billing,"Hi support, Please explain the extra charge of Rs 2499 on my bill. Thank you."
+M0356,account,"Hi, How do I stop marketing emails from my account settings? This is the second time."
+M0357,account,Urgent: How do I update the name on my profile? Please reply soon.
+M0358,billing,"Hello team, I cancelled order #87058 but was still charged."
+M0359,technical,Please help. Dark mode makes the text impossible to read.
+M0360,technical,Urgent: The app is stuck on the loading screen. Please reply soon.
+M0361,technical,Dark mode makes the text impossible to read.
+M0362,technical,"Hi support, Dark mode makes the text impossible to read. Thanks."
+M0363,technical,"Hi, The website is very slow on my phone. Thank you."
+M0364,billing,"Hi, Why is my bill Rs 149 this month? It is usually lower."
+M0365,delivery,Can you deliver order #56896 to a different address? I am away this week. Thank you.
+M0366,delivery,can i pick up order #44224 from the store instead? thanks.
+M0367,delivery,the delivery agent marked it delivered but i did not get anything. please reply soon.
+M0368,technical,"Hi support, The checkout button does nothing when I tap it."
+M0369,billing,Urgent: I was charged twice for order #28121. Please refund the extra Rs 1199. This is the second time.
+M0370,technical,urgent: notifications stopped working after i updated the app. thanks.
+M0371,account,"Hi, Please delete my account and my data."
+M0372,technical,"hello team, search results do not load after the latest update. thanks."
+M0373,billing,can i get a gst invoice for my last purchase? thank you.
+M0374,account,Please delete my account and my data.
+M0375,delivery,Can I pick up order #37826 from the store instead? Thank you.
+M0376,technical,"I cannot upload my photo, it shows an error."
+M0377,delivery,"Hi support, The tracking page has not updated for 9 days. Please reply soon."
+M0378,account,Urgent: I am not getting the login code on my new number. Please reply soon.
+M0379,billing,"Hello team, The EMI amount on my statement looks wrong."
+M0380,account,I want to change the phone number on my profile. Please reply soon.
+M0381,billing,"Hello team, Why is my bill Rs 2499 this month? It is usually lower. Thanks."
+M0382,billing,Urgent: Can I get a GST invoice for my last purchase?
+M0383,delivery,The tracking page has not updated for 11 days. Thank you.
+M0384,delivery,Can you deliver order #89788 to a different address? I am away this week. Please reply soon.
+M0385,account,"hi support, someone else logged in to my account, please help."
+M0386,technical,"Hi, The page shows error timeout when I try to pay. Thanks."
+M0387,account,"hello team, someone else logged in to my account, please help. thank you."
+M0388,delivery,"Hello team, The courier called but never came to my building."
+M0389,account,How do I update the name on my profile?
+M0390,account,i am not getting the login code on my new number. thank you.
+M0391,account,"Someone else logged in to my account, please help. This is the second time."
+M0392,billing,"Hi, Please explain the extra charge of Rs 149 on my bill."
+M0393,billing,Urgent: Please explain the extra charge of Rs 299 on my bill.
+M0394,delivery,The courier called but never came to my building. Thanks.
+M0395,technical,"Hi support, Images on the product page are not loading. Thank you."
+M0396,delivery,"Hi support, How long does delivery take to Mysuru?"
+M0397,account,Urgent: I forgot my password and the reset link has expired.
+M0398,billing,"Hi support, I paid by UPI but the order still says payment pending. This is the second time."
+M0399,billing,"Hello team, I was charged twice for order #25973. Please refund the extra Rs 149. Thank you."
+M0400,technical,Notifications stopped working after I updated the app. Thanks.
+M0401,delivery,Please help. My order #34773 has not arrived yet. It was due on Monday. Thank you.
+M0402,account,can i merge my two accounts into one? please reply soon.
+M0403,delivery,urgent: can you deliver order #96760 to a different address? i am away this week.
+M0404,technical,"hi support, the app closes by itself when i open the cart."
+M0405,delivery,I received the wrong item in my parcel. This is the second time.
+M0406,account,Please help. I want to change the phone number on my profile.
+M0407,technical,"Hi, I cannot upload my photo, it shows an error. This is the second time."
+M0408,delivery,"Hi, How long does delivery take to Guwahati?"
+M0409,billing,"Hello team, I cancelled order #46316 but was still charged. Thanks."
+M0410,billing,"Hi support, My coupon code SAVE10 was not applied at checkout."
+M0411,technical,Urgent: The app closes by itself when I open the cart. Please reply soon.
+M0412,account,I forgot my password and the reset link has expired. This is the second time.
+M0413,billing,i asked for a refund for order #54037 9 days ago and still have not got it.
+M0414,technical,The website is very slow on my phone.
+M0415,account,Urgent: Can I merge my two accounts into one?
+M0416,technical,"hi, dark mode makes the text impossible to read. please reply soon."
+M0417,billing,"Hi, Why is my bill Rs 799 this month? It is usually lower."
+M0418,billing,"Hi, I asked for a refund for order #19623 10 days ago and still have not got it."
+M0419,billing,Please help. I cancelled order #77176 but was still charged. Thanks.
+M0420,delivery,Can I pick up order #41224 from the store instead? Please reply soon.
+M0421,billing,i cancelled order #31769 but was still charged.
+M0422,technical,Please help. The website is very slow on my phone. This is the second time.
+M0423,billing,Urgent: I asked for a refund for order #42987 12 days ago and still have not got it. Thanks.
+M0424,technical,Please help. The app is stuck on the loading screen. Please reply soon.
+M0425,delivery,Urgent: Only one of the two items in order #35884 was delivered. Thank you.
+M0426,delivery,"Hello team, The delivery agent marked it delivered but I did not get anything. Please reply soon."
+M0427,technical,Search results do not load after the latest update. Please reply soon.
+M0428,delivery,"hello team, can you deliver order #55650 to a different address? i am away this week. thanks."
+M0429,account,"Hi support, My account is locked after too many login attempts. This is the second time."
+M0430,delivery,Can you deliver order #22401 to a different address? I am away this week. This is the second time.
+M0431,account,how do i change the email on my account? this is the second time.
+M0432,delivery,The package arrived damaged and the box was torn. This is the second time.
+M0433,delivery,I received the wrong item in my parcel. Please reply soon.
+M0434,billing,"Hello team, I was charged twice for order #13080. Please refund the extra Rs 149. Please reply soon."
+M0435,billing,Urgent: The payment failed but the money was deducted from my bank account. Thanks.
+M0436,technical,Please help. Images on the product page are not loading. Thank you.
+M0437,technical,The app closes by itself when I open the cart. Thank you.
+M0438,account,"Hi, I forgot my password and the reset link has expired. Thank you."
+M0439,billing,I cancelled order #71082 but was still charged.
+M0440,delivery,How long does delivery take to Jaipur? This is the second time.
+M0441,technical,Urgent: The website is very slow on my phone.
+M0442,billing,Please help. I cancelled order #95106 but was still charged.
+M0443,delivery,Urgent: Can you deliver order #55855 to a different address? I am away this week. This is the second time.
+M0444,technical,"I cannot upload my photo, it shows an error. This is the second time."
+M0445,technical,"Hello team, I cannot upload my photo, it shows an error."
+M0446,billing,Please help. The EMI amount on my statement looks wrong.
+M0447,account,I forgot my password and the reset link has expired.
+M0448,account,"hi, i forgot my password and the reset link has expired."
+M0449,delivery,my order #15890 has not arrived yet. it was due on monday.
+M0450,account,"hi, my account is locked after too many login attempts. thank you."
+M0451,delivery,"Hi, Can you deliver order #70866 to a different address? I am away this week. This is the second time."
+M0452,account,"Hello team, My account is locked after too many login attempts. Thanks."
+M0453,delivery,"Hello team, How long does delivery take to Pune? Please reply soon."
+M0454,technical,Urgent: The website is very slow on my phone. Thanks.
+M0455,technical,"Hello team, Search results do not load after the latest update."
+M0456,account,Urgent: I am not getting the login code on my new number. This is the second time.
+M0457,account,"Hi, Someone else logged in to my account, please help. This is the second time."
+M0458,account,Urgent: Please delete my account and my data.
+M0459,billing,Please help. I paid by UPI but the order still says payment pending.
+M0460,delivery,How long does delivery take to Kochi?
+M0461,account,"hi support, i want to change the phone number on my profile."
+M0462,account,"Hi support, Please delete my account and my data."
+M0463,delivery,Please help. The package arrived damaged and the box was torn.
+M0464,billing,Please help. My coupon code SAVE10 was not applied at checkout. Please reply soon.
+M0465,account,Please help. How do I stop marketing emails from my account settings? Thank you.
+M0466,technical,the app closes by itself when i open the cart.
+M0467,delivery,"Hello team, The delivery agent marked it delivered but I did not get anything."
+M0468,account,"Hello team, How do I stop marketing emails from my account settings? Thank you."
+M0469,billing,I was charged twice for order #84190. Please refund the extra Rs 299.
+M0470,account,Urgent: My account is locked after too many login attempts. Please reply soon.
+M0471,delivery,"Hi, The courier called but never came to my building. Thanks."
+M0472,billing,I paid by UPI but the order still says payment pending.
+M0473,delivery,"Hello team, The tracking page has not updated for 8 days. Thanks."
+M0474,account,"Urgent: Someone else logged in to my account, please help. Thank you."
+M0475,billing,Please help. My coupon code FEST20 was not applied at checkout. Thanks.
+M0476,delivery,"Hi support, The courier called but never came to my building."
+M0477,billing,"Hello team, Please explain the extra charge of Rs 450 on my bill."
+M0478,billing,"Hi support, The payment failed but the money was deducted from my bank account. Thank you."
+M0479,billing,"Hello team, I paid by UPI but the order still says payment pending. Thanks."
+M0480,technical,"Hello team, The checkout button does nothing when I tap it. Thanks."

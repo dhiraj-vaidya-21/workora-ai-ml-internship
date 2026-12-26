@@ -1,0 +1,93 @@
+WORKORA TASK KIT
+AI & Machine Learning - Task 4 of 7: Customer Message Classifier (NLP)
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will sort made-up customer-support messages into billing, delivery,
+technical or account. You will clean the text, turn it into TF-IDF numbers,
+train a classifier, read its precision and recall for each category, and
+test it on messages it has never seen, including five you write yourself.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-text-classifier-guide.pdf
+    TF-IDF with a tiny worked example, two simple text classifiers,
+    precision and recall per category, why a perfect score is suspicious
+    here, measured ideas for improvement, and common problems.
+- 2-text-classifier-starter.ipynb
+    A Python notebook that reads the messages, splits them and builds the
+    TF-IDF features as worked examples, and leaves the cleaning, the model,
+    your five messages and your ideas for you, with a check cell.
+- ml_support_messages_v1.csv
+    The data: 480 made-up customer messages, 120 in each category. No real
+    customer wrote them.
+- extra_test_messages.csv
+    Extra for this kit: 40 new made-up messages (10 per category) written in
+    other words. Use them only for testing, never for training.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-text-classifier-guide.pdf, especially "Why a perfect score should
+    make you suspicious".
+2.  Open 2-text-classifier-starter.ipynb in Colab, upload both CSV files,
+    then Runtime, Run all.
+3.  Finish the clean() function and train Multinomial Naive Bayes or
+    logistic regression.
+4.  Read the classification report for the test split and for the 40 harder
+    messages.
+5.  Write five messages of your own, note the label you expect, and explain
+    the wrong ones.
+6.  Write two ideas for improvement, run the check cell, and share the
+    notebook.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook or GitHub repository link with your code, both
+  classification reports, your five test messages with the model's labels,
+  and two ideas for improvement.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The vectorizer is fitted once, on the training messages; everything else
+    uses transform.
+[ ] The five messages are your own, and you wrote the expected label before
+    running the model.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- scikit-learn: text feature extraction
+    https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction
+    Bag of words and TF-IDF, with TfidfVectorizer examples and notes on stop
+    words.
+- scikit-learn: naive Bayes
+    https://scikit-learn.org/stable/modules/naive_bayes.html
+    MultinomialNB for word counts and TF-IDF features.
+- scikit-learn: metrics and scoring
+    https://scikit-learn.org/stable/modules/model_evaluation.html
+    What MAE, R squared, precision, recall and the confusion matrix measure.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- The notebook runs in Google Colab or Jupyter. In Colab: Upload notebook
+  (on the start page, or File, then Upload notebook); open the Files panel
+  (the folder in the left-hand bar), add the data file, and only then choose
+  Runtime, Run all.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
