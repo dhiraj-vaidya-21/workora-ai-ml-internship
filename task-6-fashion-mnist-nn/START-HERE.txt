@@ -1,0 +1,84 @@
+WORKORA TASK KIT
+AI & Machine Learning - Task 6 of 7: Image Classifier with a Small Neural Network
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will train a small neural network in Google Colab to tell ten kinds of
+clothing apart in the Fashion-MNIST pictures, which come with TensorFlow.
+You will plot training and validation accuracy, draw a confusion matrix,
+show three pictures the model got wrong, and explain why it mixes them up.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-neural-network-guide.pdf
+    Pictures as numbers, what a Dense layer learns (with the parameter count
+    worked out), epochs and the two accuracy lines, how to read a confusion
+    matrix, the steps with code, and common problems.
+- 2-neural-network-starter.ipynb
+    A Colab notebook that loads Fashion-MNIST, scales the pixels, trains the
+    network and draws the charts, and leaves the sample pictures, the model,
+    the three mistakes and your explanation for you.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-neural-network-guide.pdf, especially the parts on the two
+    accuracy lines and the confusion matrix.
+2.  Upload 2-neural-network-starter.ipynb to Colab and choose Runtime, Run
+    all (no data file needed).
+3.  Show ten sample pictures with their class names.
+4.  Build the model (Flatten, Dense 128 relu, Dense 10 softmax) and train
+    it.
+5.  Read the accuracy plot and the confusion matrix, then show three wrong
+    pictures.
+6.  Write your two-sentence explanation, run the check cell, and share the
+    notebook.
+
+WHAT TO HAND IN
+---------------
+- A Colab notebook link with the training plot, the confusion matrix, three
+  wrong pictures and your two-sentence explanation.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The outputs (plots and confusion matrix) are saved in the notebook you
+    share.
+[ ] The explanation names the classes that are mixed up most.
+[ ] The link opens in a private window without asking to sign in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Google Colab
+    https://colab.research.google.com/
+    Run Python notebooks in your browser for free. Upload the .ipynb file
+    and the data file.
+- TensorFlow tutorial: basic image classification
+    https://www.tensorflow.org/tutorials/keras/classification
+    TensorFlow's own walk-through with Fashion-MNIST and a network of the
+    same size.
+- Fashion-MNIST on GitHub
+    https://github.com/zalandoresearch/fashion-mnist
+    Where the pictures come from: the ten classes, the sizes and the MIT
+    licence.
+- Keras: training APIs (fit, evaluate, predict)
+    https://keras.io/api/models/model_training_apis/
+    Epochs, validation_split and the History object that holds the accuracy
+    per epoch.
+
+PLEASE NOTE
+-----------
+- Fashion-MNIST was made by Zalando Research and is shared under the MIT
+  licence; TensorFlow downloads it the first time the notebook loads it.
+- Run this notebook in Google Colab: its first cell installs what it needs.
+  On your own computer it needs the same packages installed with pip.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
