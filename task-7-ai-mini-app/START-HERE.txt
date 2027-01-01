@@ -1,0 +1,96 @@
+WORKORA TASK KIT
+AI & Machine Learning - Task 7 of 7: AI Mini-App with a Model Report
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will turn a model into something other people can use: a small Streamlit
+or Gradio app where someone types in a made-up student's study habits and
+sees a prediction, with a note on what the model is for and its limits. You
+will also write a one-page model report and publish everything on GitHub.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 1-mini-app-guide.pdf
+    Saving and loading a model safely, how a Streamlit app runs, what the
+    note and the model report should say (with worked examples), how to run
+    the app, how to publish it on GitHub, checks and common problems.
+- 2-model-report-template.docx
+    A one-page model report template: what the model does, data, metrics,
+    weaknesses, fairness and safe use.
+- mini-app/
+    A working mini-app around the pass-or-fail model from Task 3:
+    train_model.py, the Streamlit app (app.py), a Gradio version,
+    requirements.txt, a README template and the made-up data. Adapt it to
+    your own best model.
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 1-mini-app-guide.pdf, especially "Save the model once" and "The
+    model report".
+2.  In the mini-app folder, make a virtual environment and install
+    requirements.txt (see the guide).
+3.  Run python train_model.py, then streamlit run app.py, and try a few
+    inputs.
+4.  Adapt train_model.py and app.py to your best model from an earlier task,
+    and update the note.
+5.  Fill in 2-model-report-template.docx and save it as model-report.pdf.
+6.  Upload the app files, the README and the report to a new GitHub
+    repository.
+
+WHAT TO HAND IN
+---------------
+- A GitHub repository link with the app code, the README and the model
+  report. Add a demo video or a hosted app link if you have one.
+- Before you submit a link, set its sharing to "Anyone with the link can
+  view" and open it in a private (incognito) window. If it asks you to sign
+  in or request access, the reviewer cannot open it either: change the
+  sharing first.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] The repository has no .venv folder and no passwords or keys.
+[ ] The README run steps work in a fresh folder.
+[ ] The note in the app and the model report use the same numbers.
+[ ] The repository opens in a private window without signing in.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- Streamlit documentation
+    https://docs.streamlit.io/
+    Inputs, st.metric, st.cache_resource and how to run an app.
+- Gradio quickstart
+    https://www.gradio.app/guides/quickstart
+    Install Gradio and build an app around one Python function.
+- joblib: joblib.load
+    https://joblib.readthedocs.io/en/stable/generated/joblib.load.html
+    Loading a saved model, and the warning about files you did not make
+    yourself.
+- scikit-learn: model persistence
+    https://scikit-learn.org/stable/model_persistence.html
+    Saving models, and why the scikit-learn version must match.
+- Python: virtual environments (venv)
+    https://docs.python.org/3/library/venv.html
+    Creating and turning on a virtual environment on Windows, macOS and
+    Linux.
+- GitHub Docs: adding a file to a repository
+    https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+    Uploading files in the browser (Add file, then Upload files), and the
+    size limits.
+- Streamlit Community Cloud: deploy your app
+    https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app
+    Optional: put the app online for free from your GitHub repository.
+
+PLEASE NOTE
+-----------
+- The practice data in this kit is made up. It describes no real person and
+  is for learning only.
+- The mini-app runs on your own computer with Python 3.10 or newer, or
+  online with Streamlit Community Cloud. Colab is not needed for this task.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.
